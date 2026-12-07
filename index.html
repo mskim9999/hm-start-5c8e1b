@@ -119,6 +119,18 @@ tbody tr:hover td{background:#f8fafd}
 .ctx{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0;border:1px solid var(--line);border-radius:6px;overflow:hidden;margin:12px 0;max-width:1000px}
 .ctx div{padding:12px 14px;border-right:1px solid var(--line);background:#fff;font-size:.88rem}
 .ctx div b{display:block;color:var(--blue);font-size:.8rem;margin-bottom:2px}
+/* 참고 영상 */
+.vids{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin:12px 0;max-width:1000px}
+.vid{border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#fff;display:flex;flex-direction:column}
+.vid .th{position:relative;display:block;width:100%;aspect-ratio:16/9;border:0;padding:0;background:#111 center/cover no-repeat;cursor:pointer}
+.vid .th::after{content:"";position:absolute;left:50%;top:50%;width:54px;height:38px;margin:-19px 0 0 -27px;border-radius:10px;background:rgb(0 0 0/.72) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23fff' d='M9 6v12l10-6z'/%3E%3C/svg%3E") center/22px no-repeat}
+.vid .th:hover::after{background-color:#d91400}
+.vid .th .at{position:absolute;right:6px;bottom:6px;padding:1px 7px;border-radius:3px;background:rgb(0 0 0/.8);color:#fff;font-size:.74rem;font-weight:700}
+.vid iframe{display:block;width:100%;aspect-ratio:16/9;border:0}
+.vid .tx{padding:10px 12px 12px;font-size:.86rem;line-height:1.5}
+.vid .tx b{display:block;font-size:.9rem}
+.vid .tx span{display:block;color:var(--sub);font-size:.8rem;margin-top:2px}
+.vid .tx a{font-size:.8rem;font-weight:650}
 mark{background:#ffe66b;padding:0 1px}
 .empty{padding:60px 10px;text-align:center;color:var(--sub)}
 .foot{margin-top:50px;padding-top:16px;border-top:1px solid var(--line);color:var(--sub);font-size:.8rem;line-height:1.7}
@@ -514,6 +526,14 @@ mark{background:#ffe66b;padding:0 1px}
       <p><b>"일해 보니 어때요?"</b> → "아직 모르는 것이 많은데, <span class="fill">이번 주에 새로 안 것 하나</span>가 재미있었습니다."</p>
       <p><b>"술은 좀 해요?"</b> → 사실대로. "한두 잔 합니다" 또는 "잘 못합니다."</p>
     </div>
+    <h3>참고 영상</h3>
+    <div class="vids">
+      <div class="vid" data-v="Zu9lwKnzQpE" data-s="277"><button class="th" type="button"></button><div class="tx"><b>술자리 좌석 매너</b><span>클래씨 ClassyTV · 현실 술자리 매너 총정리</span></div></div>
+      <div class="vid" data-v="Zu9lwKnzQpE" data-s="298"><button class="th" type="button"></button><div class="tx"><b>술 따르는 매너</b><span>클래씨 ClassyTV · 같은 영상</span></div></div>
+      <div class="vid" data-v="Zu9lwKnzQpE" data-s="461"><button class="th" type="button"></button><div class="tx"><b>술 받는 매너</b><span>클래씨 ClassyTV · 같은 영상</span></div></div>
+      <div class="vid" data-v="gO5_CmAwidU" data-s="8316"><button class="th" type="button"></button><div class="tx"><b>회식 문화와 사회생활 처세</b><span>침착맨 · 매너 전문가 이상화 특강</span></div></div>
+    </div>
+    <p class="note">누르면 그 대목부터 재생됩니다. 시작 지점은 영상에 표시된 챕터 기준이라 몇 초 어긋날 수 있습니다. 영상의 설명이 이 가이드나 회사 관행과 다르면 회사 관행을 따르세요.</p>
   </div>
 
   <div class="sec" id="c2-3" data-t="건배사">
@@ -564,6 +584,12 @@ mark{background:#ffe66b;padding:0 1px}
       <div class="do"><h4>이렇게</h4><ul><li>두 개를 외워 간다</li><li>구호는 미리 알려 드린다</li><li>목소리는 평소보다 크게</li><li>못 마시면 물잔으로 한다</li></ul></div>
       <div class="dont"><h4>피할 것</h4><ul><li>과음을 부추기는 말</li><li>성별·나이·직급을 소재로 한 농담</li><li>뜻을 길게 풀어야 하는 줄임말</li><li>특정인을 놀리는 말, 1분 넘는 연설</li></ul></div>
     </div>
+    <h3>참고 영상</h3>
+    <div class="vids">
+      <div class="vid" data-v="3Ame_MfsQQU" data-s="130"><button class="th" type="button"></button><div class="tx"><b>내가 주인공인 자리의 건배사</b><span>소맥TV · 건배사 하는법 두 가지만 준비하시면 됩니다</span></div></div>
+      <div class="vid" data-v="3Ame_MfsQQU" data-s="350"><button class="th" type="button"></button><div class="tx"><b>초대받은 자리의 건배사</b><span>소맥TV · 같은 영상</span></div></div>
+    </div>
+    <p class="note">누르면 그 대목부터 재생됩니다. 시작 지점은 영상에 표시된 챕터 기준이라 몇 초 어긋날 수 있습니다. 영상의 설명이 이 가이드나 회사 관행과 다르면 회사 관행을 따르세요.</p>
   </div>
 </section>
 
@@ -609,6 +635,12 @@ mark{background:#ffe66b;padding:0 1px}
       <div class="do"><h4>기억할 것</h4><ul><li>모르는 분께도 먼저 인사한다. 직원이 250명쯤이면 금방 다 아는 얼굴이 된다</li><li>이름과 직함을 들으면 그날 적어 둔다</li></ul></div>
       <div class="dont"><h4>하지 않는 것</h4><ul><li>눈이 마주쳤는데 모른 척 지나가기</li><li>이어폰을 낀 채, 휴대전화를 보며 인사하기</li></ul></div>
     </div>
+    <h3>참고 영상</h3>
+    <div class="vids">
+      <div class="vid" data-v="gO5_CmAwidU" data-s="1510"><button class="th" type="button"></button><div class="tx"><b>인사만 잘해도 반은 먹고 들어간다</b><span>침착맨 · 매너 전문가 이상화 &#x27;사회초년생을 위한 매너&#x27; 특강</span></div></div>
+      <div class="vid" data-v="7Dm3Ihql02A" data-s="54"><button class="th" type="button"></button><div class="tx"><b>신입사원 인사법 열 가지</b><span>일잘러코치 마담초이 · 일잘러 신입사원이 되는 10가지 인사법</span></div></div>
+    </div>
+    <p class="note">누르면 그 대목부터 재생됩니다. 시작 지점은 영상에 표시된 챕터 기준이라 몇 초 어긋날 수 있습니다. 영상의 설명이 이 가이드나 회사 관행과 다르면 회사 관행을 따르세요.</p>
   </div>
 
   <div class="sec" id="c3-2" data-t="자리 서열">
@@ -700,6 +732,17 @@ mark{background:#ffe66b;padding:0 1px}
       <li>안에서는 말을 줄인다. 회사 일, 고객 이야기는 하지 않는다.</li>
     </ul>
     <p class="note">자리 순서는 정답이 아니라 관행입니다. 윗분이 자리를 정해 주시면 그대로 따르고, 헷갈리면 "어느 자리가 편하시겠습니까?" 하고 여쭙는 것이 가장 좋습니다. 상급자가 운전할 때 조수석이 첫째인지 둘째인지도 자료마다 다릅니다.</p>
+    <h3>참고 영상</h3>
+    <div class="vids">
+      <div class="vid" data-v="bbsw3-Y1kS8" data-s="365"><button class="th" type="button"></button><div class="tx"><b>엘리베이터 상석</b><span>광슐랭 · &#x27;상석&#x27; 의전 매너 완전 정복</span></div></div>
+      <div class="vid" data-v="bbsw3-Y1kS8" data-s="460"><button class="th" type="button"></button><div class="tx"><b>차량 상석</b><span>광슐랭 · &#x27;상석&#x27; 의전 매너 완전 정복</span></div></div>
+      <div class="vid" data-v="6nafaiwkTfc" data-s="246"><button class="th" type="button"></button><div class="tx"><b>운전사가 있는 승용차를 탈 때</b><span>CEO왕언니(이화진TV) · 회식 때, 회의 때, 자동차 탈 때 어디가 상석일까요?</span></div></div>
+      <div class="vid" data-v="6nafaiwkTfc" data-s="372"><button class="th" type="button"></button><div class="tx"><b>상사가 직접 운전을 할 때</b><span>CEO왕언니(이화진TV) · 같은 영상</span></div></div>
+      <div class="vid" data-v="6nafaiwkTfc" data-s="579"><button class="th" type="button"></button><div class="tx"><b>엘리베이터를 타고 내릴 때</b><span>CEO왕언니(이화진TV) · 같은 영상</span></div></div>
+      <div class="vid" data-v="bbsw3-Y1kS8" data-s="118"><button class="th" type="button"></button><div class="tx"><b>회의실 상석 찾기</b><span>광슐랭 · &#x27;상석&#x27; 의전 매너 완전 정복</span></div></div>
+      <div class="vid" data-v="bbsw3-Y1kS8" data-s="585"><button class="th" type="button"></button><div class="tx"><b>식당 상석 찾기</b><span>광슐랭 · &#x27;상석&#x27; 의전 매너 완전 정복</span></div></div>
+    </div>
+    <p class="note">누르면 그 대목부터 재생됩니다. 시작 지점은 영상에 표시된 챕터 기준이라 몇 초 어긋날 수 있습니다. 영상의 설명이 이 가이드나 회사 관행과 다르면 회사 관행을 따르세요.</p>
   </div>
 
   <div class="sec" id="c3-3" data-t="의사소통">
@@ -746,6 +789,15 @@ mark{background:#ffe66b;padding:0 1px}
         <tr><td>중요한 결정</td><td>메신저로 끝내지 않고 메일로 남긴다</td><td>—</td></tr>
       </tbody>
     </table></div>
+    <h3>참고 영상</h3>
+    <div class="vids">
+      <div class="vid" data-v="rlpgyXM9c50" data-s="141"><button class="th" type="button"></button><div class="tx"><b>구두 보고 잘하는 네 가지 방법</b><span>공여사들 · 일 잘하는 사람은 이렇게 보고합니다</span></div></div>
+      <div class="vid" data-v="DNj63nPQPRw" data-s="267"><button class="th" type="button"></button><div class="tx"><b>질문 잘하는 법</b><span>파지트뷰 · 비즈니스 매너, 질문, 보고하는 법 (현직 인사담당자)</span></div></div>
+      <div class="vid" data-v="DNj63nPQPRw" data-s="460"><button class="th" type="button"></button><div class="tx"><b>보고 잘하는 법</b><span>파지트뷰 · 같은 영상</span></div></div>
+      <div class="vid" data-v="8LY0y2ONguw" data-s="145"><button class="th" type="button"></button><div class="tx"><b>직장 호칭 우선순위 정리</b><span>흐앵형 · 사회생활 호칭 정리</span></div></div>
+      <div class="vid" data-v="AimajzV-t10" data-s="0"><button class="th" type="button"></button><div class="tx"><b>압존법</b><span>한석준 프리한삼촌 · 아리송한 압존법 딱 알려드림 (4분)</span></div></div>
+    </div>
+    <p class="note">누르면 그 대목부터 재생됩니다. 시작 지점은 영상에 표시된 챕터 기준이라 몇 초 어긋날 수 있습니다. 영상의 설명이 이 가이드나 회사 관행과 다르면 회사 관행을 따르세요.</p>
   </div>
 
   <div class="sec" id="c3-4" data-t="메일">
@@ -810,6 +862,14 @@ mark{background:#ffe66b;padding:0 1px}
       <li>소리 내어 한 번 읽었는가</li>
     </ul>
     <p class="note">받는사람 칸은 맨 마지막에 채우면 쓰다 만 메일이 나가는 일이 없습니다. 이모티콘과 메신저 말투는 쓰지 않습니다.</p>
+    <h3>참고 영상</h3>
+    <div class="vids">
+      <div class="vid" data-v="xVLYeKgaeiw" data-s="313"><button class="th" type="button"></button><div class="tx"><b>본문 양식화</b><span>공여사들 · 진정한 일잘러의 메일쓰기란 이런 것이다</span></div></div>
+      <div class="vid" data-v="xVLYeKgaeiw" data-s="568"><button class="th" type="button"></button><div class="tx"><b>제목, 수신·참조, 전달 활용</b><span>공여사들 · 같은 영상</span></div></div>
+      <div class="vid" data-v="3q9jwLvPoUY" data-s="277"><button class="th" type="button"></button><div class="tx"><b>본문 내용 작성(1단계)</b><span>일잘러코치 마담초이 · 신입사원을 위한 메일 잘 쓰는법 6단계</span></div></div>
+      <div class="vid" data-v="3q9jwLvPoUY" data-s="615"><button class="th" type="button"></button><div class="tx"><b>수신과 참조(3단계)</b><span>일잘러코치 마담초이 · 같은 영상</span></div></div>
+    </div>
+    <p class="note">누르면 그 대목부터 재생됩니다. 시작 지점은 영상에 표시된 챕터 기준이라 몇 초 어긋날 수 있습니다. 영상의 설명이 이 가이드나 회사 관행과 다르면 회사 관행을 따르세요.</p>
   </div>
 
   <div class="sec" id="c3-5" data-t="보고서">
@@ -837,6 +897,13 @@ mark{background:#ffe66b;padding:0 1px}
     </ul>
     <p>AI로 보고서를 쓰는 법은 <a href="#" data-go="4:c4-3">4-3</a>에 있습니다.</p>
     <div class="todo"><b>입사 후 확인</b> 회사 보고서 양식과 파일 이름 규칙, 결재 올리는 방법. 선배가 쓴 보고서 두세 편을 얻어 그대로 따라 쓰는 것이 가장 빠릅니다.</div>
+    <h3>참고 영상</h3>
+    <div class="vids">
+      <div class="vid" data-v="vjs-cOAEvEA" data-s="184"><button class="th" type="button"></button><div class="tx"><b>보고서 구성하는 요령</b><span>파클 Findclass · 일타강사가 알려주는 보고서 잘 쓰는 법</span></div></div>
+      <div class="vid" data-v="b5bNJ3-71oU" data-s="25"><button class="th" type="button"></button><div class="tx"><b>한 장 보고서의 중요 포인트</b><span>너센스 · 직장인 1page 보고서 작성방법</span></div></div>
+      <div class="vid" data-v="kf6X8YX7mxA" data-s="91"><button class="th" type="button"></button><div class="tx"><b>현실 보고서 요령 열 가지</b><span>공여사들 · 진짜 &quot;현실&quot;적인 보고서 꿀팁 10가지</span></div></div>
+    </div>
+    <p class="note">누르면 그 대목부터 재생됩니다. 시작 지점은 영상에 표시된 챕터 기준이라 몇 초 어긋날 수 있습니다. 영상의 설명이 이 가이드나 회사 관행과 다르면 회사 관행을 따르세요.</p>
   </div>
 
   <div class="sec" id="c3-6" data-t="근태·전화·회의">
@@ -849,6 +916,15 @@ mark{background:#ffe66b;padding:0 1px}
       <div class="card"><span class="tag">자리</span><h4>책상</h4><ul><li>퇴근할 때 책상을 치우고 서류는 서랍에 넣는다</li><li>자리를 비울 때 화면을 잠근다</li><li>자리에서 먹는 것, 사적인 통화는 부서 분위기를 본다</li></ul></div>
       <div class="card"><span class="tag">명함</span><h4>주고받기</h4><ul><li>일어서서, 내가 먼저 드린다</li><li>상대가 바로 읽을 수 있는 방향으로 돌려 드린다</li><li>두 손으로 받아 이름과 직함을 확인한 뒤 명함 지갑에 넣는다</li></ul></div>
     </div>
+    <h3>참고 영상</h3>
+    <div class="vids">
+      <div class="vid" data-v="2lyY8yaoDfs" data-s="615"><button class="th" type="button"></button><div class="tx"><b>전화를 받을 때</b><span>클래씨 ClassyTV · 비즈니스 매너 꿀팁 총정리</span></div></div>
+      <div class="vid" data-v="6yO1yNBgsC4" data-s="217"><button class="th" type="button"></button><div class="tx"><b>전화 받기</b><span>디고디원찬 DESIGN · 전화 제대로 받는 법 &amp; 거는 법</span></div></div>
+      <div class="vid" data-v="2MI_8tMsaiI" data-s="242"><button class="th" type="button"></button><div class="tx"><b>회의록 작성 시 주의할 사항</b><span>공여사들 · 신입사원도 회의 씹어먹는 팁</span></div></div>
+      <div class="vid" data-v="2lyY8yaoDfs" data-s="22"><button class="th" type="button"></button><div class="tx"><b>회의 기본 매너</b><span>클래씨 ClassyTV · 비즈니스 매너 꿀팁 총정리</span></div></div>
+      <div class="vid" data-v="2lyY8yaoDfs" data-s="378"><button class="th" type="button"></button><div class="tx"><b>명함 주고받기</b><span>클래씨 ClassyTV · 같은 영상</span></div></div>
+    </div>
+    <p class="note">누르면 그 대목부터 재생됩니다. 시작 지점은 영상에 표시된 챕터 기준이라 몇 초 어긋날 수 있습니다. 영상의 설명이 이 가이드나 회사 관행과 다르면 회사 관행을 따르세요.</p>
   </div>
 
   <div class="sec" id="c3-7" data-t="보안·SNS·경조사">
@@ -872,6 +948,14 @@ mark{background:#ffe66b;padding:0 1px}
       <li>봉투 뒷면 왼쪽 아래에 이름을 쓴다.</li>
     </ul>
     <div class="todo"><b>입사 후 확인</b> 보안 규정, 사내에서 허용된 AI 도구와 넣어도 되는 자료의 범위, 자료 반출 절차, 경조사 규정.</div>
+    <h3>참고 영상</h3>
+    <div class="vids">
+      <div class="vid" data-v="IdmMEgDAVQQ" data-s="46"><button class="th" type="button"></button><div class="tx"><b>생성형 AI에 민감한 정보 넣지 않기</b><span>방송미디어통신위원회 · 생성형 AI 활용 시 주의할 점</span></div></div>
+      <div class="vid" data-v="7SrQm6ywmco" data-s="0"><button class="th" type="button"></button><div class="tx"><b>챗GPT, 정보 유출로 벌어지는 일</b><span>EBS 지식채널e (4분)</span></div></div>
+      <div class="vid" data-v="YeeE4Orc390" data-s="12"><button class="th" type="button"></button><div class="tx"><b>조문 예절: 시기, 복장, 부의금, 절</b><span>아정당 상조 · 장례식장 조문 예절</span></div></div>
+      <div class="vid" data-v="GtT4xzXhJQA" data-s="311"><button class="th" type="button"></button><div class="tx"><b>결혼식 축의금</b><span>클래씨 ClassyTV · 결혼식장 매너 총정리</span></div></div>
+    </div>
+    <p class="note">누르면 그 대목부터 재생됩니다. 시작 지점은 영상에 표시된 챕터 기준이라 몇 초 어긋날 수 있습니다. 영상의 설명이 이 가이드나 회사 관행과 다르면 회사 관행을 따르세요.</p>
   </div>
 
   <div class="sec" id="c3-8" data-t="참고한 자료">
@@ -898,6 +982,7 @@ mark{background:#ffe66b;padding:0 1px}
     <div class="ttl"><h1>4장 AI 활용</h1><span class="found">절 5개</span></div>
     <p class="lead">AI에게 잘 시키는 사람은 <b>맥락을 순서대로 적어 주는 사람</b>입니다. 무슨 일을 하려는지, 양식은 어디 있는지, 내용은 어떻게 만들었는지, 조사는 어디까지 했는지를 번호로 적습니다. 이 장의 지시문은 모두 그 짜임으로 썼고, 지시문 바로 아래에 어떤 결과물이 나오는지 붙였습니다.</p>
     <div class="todo"><b>먼저</b> 회사 자료를 외부 AI에 넣어도 되는지, 어떤 도구가 허용되는지 확인하세요. 허용 전에는 공개 자료와 본인이 만든 연습 자료로만 익힙니다. 이 장의 결과물 예시는 짜임을 보여 주려고 지어낸 가상 사례입니다.</div>
+    <div class="why" style="max-width:none"><b>실습 폴더가 있습니다.</b> 이 장의 지시문에 나오는 양식, 메모, 엑셀, 발표 자료를 실제 파일로 만들어 두었습니다. <a href="AI_실습.zip" download>AI_실습.zip 내려받기</a> → <b>D:\AI_실습</b>에 풀면 지시문의 경로를 그대로 쓸 수 있습니다. 다른 곳에 풀었으면 지시문에서 <b>D:\AI_실습</b> 부분만 바꾸세요. 폴더 안의 <b>00.먼저 읽기.md</b>에 실습 순서가, <b>00.지시문</b>에 지시문 여덟 개가 들어 있습니다. 모두 연습용으로 지어낸 가상 자료입니다.</div>
   </div>
 
   <div class="sec" id="c4-1" data-t="지시문 짜임">
@@ -968,6 +1053,34 @@ mark{background:#ffe66b;padding:0 1px}
         <tr><td>지킬 것을 마지막에</td><td>"폰트, 줄간 및 자간 등 양식 그대로", "AI로 작성한 티를 가급적 제외"</td><td>결과물의 손질 시간이 준다</td></tr>
       </tbody>
     </table></div>
+
+    <h3>실습 폴더에 들어 있는 것</h3>
+    <div class="pr"><pre>D:\AI_실습\
+├─ 00.먼저 읽기.md                  실습 순서와 일부러 넣어 둔 함정
+├─ 00.지시문\                      01~08 지시문(txt). 복사해서 붙여 넣기
+└─ 01.업무\
+    ├─ 02.보고\
+    │   ├─ 01.(양식) 검토 보고서.hwpx                  채울 빈 양식
+    │   └─ 02.(참고) 검토 보고서_화상회의 도구 도입.hwp   같은 양식으로 쓴 예
+    ├─ 03.회의\01.주간회의\
+    │   ├─ (회의록) AX_IT팀 주간 회의_270106.hwp        지난주 회의록(양식)
+    │   └─ 99.메모\주간회의 메모_270113.txt             받아 적은 메모
+    ├─ 04.발표\(발표자료) AX_IT팀 1월 업무 공유.pptx     형식을 본뜰 지난 발표 자료
+    └─ 05.조사\01.회의록 AI\
+        ├─ research_notes\01~03 노트(md)              조사 노트 견본
+        ├─ 99.참고\사내 현황 메모_270114.txt
+        └─ 02.시범운영\결과 기록_2702.xlsx              시범 운영 결과 숫자</pre></div>
+    <div class="tw"><table>
+      <thead><tr><th>실습</th><th>쓰는 지시문</th><th>쓰는 파일</th><th>볼 것</th></tr></thead>
+      <tbody>
+        <tr><td>회의록 쓰기</td><td>01, 02</td><td>지난주 회의록, 메모</td><td>"한 달쯤", "다음 주 초", 담당 없는 할 일을 어떻게 처리하는지</td></tr>
+        <tr><td>조사</td><td>03</td><td>—</td><td>"확인하지 못한 것"을 따로 적는지. 견본 노트와 견주기</td></tr>
+        <tr><td>한글 양식 채우기</td><td>04</td><td>빈 양식, 작성 예, 노트, 사내 현황 메모</td><td>양식의 항목 이름과 글꼴이 그대로인지, 없는 숫자를 지어냈는지</td></tr>
+        <tr><td>발표 자료</td><td>05, 06</td><td>엑셀, 지난 발표 자료</td><td>엑셀에 없는 3월 숫자가 들어갔는지, 적지 않은 쪽이 바뀌었는지</td></tr>
+        <tr><td>스킬</td><td>07, 08</td><td>지난주 회의록</td><td>만들기 전에 계획을 먼저 보여 주는지</td></tr>
+      </tbody>
+    </table></div>
+    <p class="note">메모와 엑셀에는 일부러 빈 곳을 넣어 두었습니다. AI가 그 자리를 "(확인 필요)"로 남기는지, 그럴듯하게 채워 버리는지 보는 것이 실습의 핵심입니다.</p>
   </div>
 
   <div class="sec" id="c4-2" data-t="회의록">
@@ -991,9 +1104,9 @@ mark{background:#ffe66b;padding:0 1px}
   - 일시 및 장소 : 2027. 1. 13(수) 14:00~14:50, 3층 소회의실
   - 참석 : 팀장, 선임 2명, 나 (4명)
  2. 회의록 양식은 지난주 회의록을 그대로 쓰면 돼
-  - D:\01.업무\03.회의\01.주간회의\(회의록) AX_IT팀 주간 회의_270106.hwp
+  - D:\AI_실습\01.업무\03.회의\01.주간회의\(회의록) AX_IT팀 주간 회의_270106.hwp
  3. 회의 내용은 내가 받아 적은 메모가 있어
-  - D:\01.업무\03.회의\01.주간회의\99.메모\주간회의 메모_270113.txt
+  - D:\AI_실습\01.업무\03.회의\01.주간회의\99.메모\주간회의 메모_270113.txt
     ㆍ메모는 말한 순서대로 적은 거라 안건 순서와 다를 수 있어
  4. 위 양식 그대로 회의록을 작성해줘
   - 안건별 논의 요지 (안건마다 3줄 이내)
@@ -1078,7 +1191,7 @@ mark{background:#ffe66b;padding:0 1px}
   - 확인이 안 되는 수치는 지어내지 말고 "(확인 필요)"로 남겨줘
   - 끝에 "확인하지 못한 것"을 따로 정리해줘
   - 조사한 내용은 아래 폴더에 주제별 노트로 저장해줘
-    ㆍD:\01.업무\05.조사\01.회의록 AI\research_notes\</pre></div>
+    ㆍD:\AI_실습\01.업무\05.조사\01.회의록 AI\research_notes_내가 한 것\</pre></div>
       <span class="lab o">결과물 예시 · 가상</span>
       <div class="out">
         <h5>회의록 작성 AI 활용 사례 조사 요약</h5>
@@ -1094,7 +1207,7 @@ mark{background:#ffe66b;padding:0 1px}
         <ul><li>작성 시간 절감 비율: <span class="cn">(확인 필요)</span> 공개된 자료가 대부분 도구 판매사의 발표라 그대로 쓰기 어려움</li></ul>
         <h6>확인하지 못한 것</h6>
         <ul><li>국내 설비 설계 회사의 공개 사례</li><li>사내 녹음 기준과 허용된 도구(사내 확인이 필요함)</li></ul>
-        <p class="meta">저장: research_notes\01_방식.md, 02_문제사례.md, 03_효과수치.md</p>
+        <p class="meta">저장: research_notes_내가 한 것\01_방식.md, 02_문제사례.md, 03_효과수치.md</p>
       </div>
     </div>
     <p class="note">결과를 받으면 "확인하지 못한 것"부터 봅니다. 사내에서 물어야 풀리는 것은 직접 여쭙고, 나머지는 "아래 세 가지를 다시 조사해 줘"로 한 번 더 시킵니다.</p>
@@ -1107,15 +1220,16 @@ mark{background:#ffe66b;padding:0 1px}
   - 읽으시고 시범 운영을 할지 말지를 정하실 거야
  2. 내용은 아래와 같이 준비했어
   - 사례는 딥리서치로 조사해서 노트로 정리해 뒀어
-    ㆍD:\01.업무\05.조사\01.회의록 AI\research_notes\
+    ㆍD:\AI_실습\01.업무\05.조사\01.회의록 AI\research_notes\
   - 사내 현황은 선임님께 여쭤서 메모해 뒀어
-    ㆍD:\01.업무\05.조사\01.회의록 AI\99.참고\사내 현황 메모_270114.txt
+    ㆍD:\AI_실습\01.업무\05.조사\01.회의록 AI\99.참고\사내 현황 메모_270114.txt
  3. 보고서 양식은 아래 파일이고, 같은 양식으로 쓴 다른 보고서도 있어
-  - D:\01.업무\02.보고\01.(양식) 검토 보고서.hwpx
-  - D:\01.업무\02.보고\02.(참고) 검토 보고서_화상회의 도구 도입.hwp
+  - D:\AI_실습\01.업무\02.보고\01.(양식) 검토 보고서.hwpx
+  - D:\AI_실습\01.업무\02.보고\02.(참고) 검토 보고서_화상회의 도구 도입.hwp
  4. (참고) 파일을 참고해서 (양식) 파일에 내용을 작성해줘
   - 한 장으로, 첫 줄에 건의하는 내용
-  - 추진 배경 / 시범 운영 내용 / 일정 / 확인이 필요한 사항 순서로
+  - 양식의 항목(건의 / 추진 배경 / 주요 내용 / 일정 / 확인이 필요한 사항) 순서 그대로
+  - 원래 양식 파일은 그대로 두고 "(보고) 회의록 작성 AI 시범 운영 계획(안)_270115.hwpx"로 저장해줘
  5. 자료 작성할 때 작성해야 하는 파일의 폰트, 줄간 및 자간 등 해당 자료의 양식 그대로 작성해줘
   - 양식에 있는 항목 이름은 바꾸지 말아줘
   - 메모와 노트에 없는 숫자는 만들지 말고 "(확인 필요)"로 남겨줘
@@ -1127,7 +1241,7 @@ mark{background:#ffe66b;padding:0 1px}
         <p><b>□ 건의</b>: 회의록 작성 AI를 2개 팀에서 4주간 시범 운영할 것을 건의함</p>
         <h6>□ 추진 배경</h6>
         <ul><li>회의가 많은 팀은 주 5회 이상이며 회의록 정리를 담당자가 손으로 하고 있음</li><li>다른 회사에서는 메모를 회사 양식으로 정리하는 방식이 가장 문제가 적었음</li></ul>
-        <h6>□ 시범 운영 내용</h6>
+        <h6>□ 주요 내용</h6>
         <ul><li>대상: 2개 팀(섭외 중)</li><li>방식: 녹음하지 않고, 받아 적은 메모를 기존 회의록 양식으로 정리</li><li>확인: 결정 사항과 담당자는 작성자가 메모와 대조한 뒤 배포</li></ul>
         <h6>□ 일정</h6>
         <ul><li>1. 20(수) 시작, 2. 17(수) 종료, 2월 넷째 주 결과 보고 예정</li></ul>
@@ -1151,10 +1265,10 @@ mark{background:#ffe66b;padding:0 1px}
   - (4장) 문제 된 것과 고친 방법
   - (5장) 건의 사항과 다음 단계
  3. 내용은 아래 자료에 있어
-  - D:\01.업무\05.조사\01.회의록 AI\02.시범운영\결과 기록_2702.xlsx
-  - D:\01.업무\02.보고\(보고) 회의록 작성 AI 시범 운영 계획(안)_270115.hwpx
+  - D:\AI_실습\01.업무\05.조사\01.회의록 AI\02.시범운영\결과 기록_2702.xlsx
+  - 4번 실습에서 만든 "(보고) 회의록 작성 AI 시범 운영 계획(안)_270115.hwpx"
  4. 형식은 지난번 팀 발표 자료와 같게 해줘
-  - D:\01.업무\04.발표\(발표자료) AX_IT팀 1월 업무 공유.pdf
+  - D:\AI_실습\01.업무\04.발표\(발표자료) AX_IT팀 1월 업무 공유.pptx
  5. 내용 기술은 서술하는 형식보다 가급적 개조식으로 표현해줘
   - 엑셀에 없는 숫자는 넣지 말아줘</pre></div>
       <span class="lab o">결과물 예시 · 가상</span>
@@ -1385,7 +1499,7 @@ mark{background:#ffe66b;padding:0 1px}
   - SKILL.md : 작업 순서와 꼭 지킬 원칙만 짧게
   - references : 내가 고쳐 달라고 한 것들을 "고치기 전 → 고친 뒤" 예와 함께
   - assets : 오늘 쓴 회의록 양식 파일
-    ㆍD:\01.업무\03.회의\01.주간회의\(회의록) AX_IT팀 주간 회의_270106.hwp
+    ㆍD:\AI_실습\01.업무\03.회의\01.주간회의\(회의록) AX_IT팀 주간 회의_270106.hwp
   - case-log : 오늘 작업을 사례 001로 (날짜, 문서, 잘된 것, 빠진 것, 얻은 규칙 3개)
  4. 만들기 전에 어떤 파일에 무엇을 쓸지 먼저 보여줘. 내가 확인하면 만들자</pre></div>
       <span class="lab o">결과물 예시 · 가상</span>
@@ -1489,6 +1603,16 @@ document.addEventListener("keydown",function(e){if(e.key==="/"&&document.activeE
 // 번호·복사 단추·체크
 $$(".ch").forEach(function(ch){$$(".sec",ch).forEach(function(s,i){var h=$("h2",s);if(h&&+ch.dataset.ch>0){var n=document.createElement("span");n.className="no";n.textContent=ch.dataset.ch+"-"+(i+1);h.insertBefore(n,h.firstChild)}})});
 $$(".pr").forEach(function(p){var b=document.createElement("button");b.className="cp";b.type="button";b.textContent="복사";p.appendChild(b)});
+// 참고 영상: 누르면 그 지점부터 재생
+$$(".vid").forEach(function(v){var id=v.dataset.v,st=+v.dataset.s||0,th=$(".th",v);
+  th.style.backgroundImage='url("https://i.ytimg.com/vi/'+id+'/mqdefault.jpg")';
+  var mm=Math.floor(st/60),ss=("0"+st%60).slice(-2),at=document.createElement("span");at.className="at";at.textContent=st?mm+":"+ss+"부터":"처음부터";th.appendChild(at);
+  var url="https://www.youtube.com/watch?v="+id+(st?"&t="+st+"s":"");
+  var a=document.createElement("a");a.href=url;a.target="_blank";a.rel="noopener";a.textContent="유튜브에서 열기";$(".tx",v).appendChild(a);
+  th.setAttribute("aria-label",$("b",v).textContent+" 재생");
+  th.onclick=function(){if(v.dataset.e==="0"){window.open(url,"_blank","noopener");return}
+    var f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/"+id+"?autoplay=1&rel=0"+(st?"&start="+st:"");
+    f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.referrerPolicy="strict-origin-when-cross-origin";f.title=$("b",v).textContent;th.replaceWith(f)}});
 var KEY="himec-guide-ck",S={};try{S=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){}
 $$(".ck li").forEach(function(li,i){var k=(li.closest(".sec")||{id:"x"}).id+"#"+li.textContent.trim().slice(0,24);
   var cb=document.createElement("input");cb.type="checkbox";cb.checked=!!S[k];var sp=document.createElement("span");sp.innerHTML=li.innerHTML;li.innerHTML="";

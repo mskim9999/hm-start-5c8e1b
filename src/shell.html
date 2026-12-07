@@ -119,6 +119,18 @@ tbody tr:hover td{background:#f8fafd}
 .ctx{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0;border:1px solid var(--line);border-radius:6px;overflow:hidden;margin:12px 0;max-width:1000px}
 .ctx div{padding:12px 14px;border-right:1px solid var(--line);background:#fff;font-size:.88rem}
 .ctx div b{display:block;color:var(--blue);font-size:.8rem;margin-bottom:2px}
+/* 참고 영상 */
+.vids{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin:12px 0;max-width:1000px}
+.vid{border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#fff;display:flex;flex-direction:column}
+.vid .th{position:relative;display:block;width:100%;aspect-ratio:16/9;border:0;padding:0;background:#111 center/cover no-repeat;cursor:pointer}
+.vid .th::after{content:"";position:absolute;left:50%;top:50%;width:54px;height:38px;margin:-19px 0 0 -27px;border-radius:10px;background:rgb(0 0 0/.72) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23fff' d='M9 6v12l10-6z'/%3E%3C/svg%3E") center/22px no-repeat}
+.vid .th:hover::after{background-color:#d91400}
+.vid .th .at{position:absolute;right:6px;bottom:6px;padding:1px 7px;border-radius:3px;background:rgb(0 0 0/.8);color:#fff;font-size:.74rem;font-weight:700}
+.vid iframe{display:block;width:100%;aspect-ratio:16/9;border:0}
+.vid .tx{padding:10px 12px 12px;font-size:.86rem;line-height:1.5}
+.vid .tx b{display:block;font-size:.9rem}
+.vid .tx span{display:block;color:var(--sub);font-size:.8rem;margin-top:2px}
+.vid .tx a{font-size:.8rem;font-weight:650}
 mark{background:#ffe66b;padding:0 1px}
 .empty{padding:60px 10px;text-align:center;color:var(--sub)}
 .foot{margin-top:50px;padding-top:16px;border-top:1px solid var(--line);color:var(--sub);font-size:.8rem;line-height:1.7}
@@ -200,6 +212,16 @@ document.addEventListener("keydown",function(e){if(e.key==="/"&&document.activeE
 // 번호·복사 단추·체크
 $$(".ch").forEach(function(ch){$$(".sec",ch).forEach(function(s,i){var h=$("h2",s);if(h&&+ch.dataset.ch>0){var n=document.createElement("span");n.className="no";n.textContent=ch.dataset.ch+"-"+(i+1);h.insertBefore(n,h.firstChild)}})});
 $$(".pr").forEach(function(p){var b=document.createElement("button");b.className="cp";b.type="button";b.textContent="복사";p.appendChild(b)});
+// 참고 영상: 누르면 그 지점부터 재생
+$$(".vid").forEach(function(v){var id=v.dataset.v,st=+v.dataset.s||0,th=$(".th",v);
+  th.style.backgroundImage='url("https://i.ytimg.com/vi/'+id+'/mqdefault.jpg")';
+  var mm=Math.floor(st/60),ss=("0"+st%60).slice(-2),at=document.createElement("span");at.className="at";at.textContent=st?mm+":"+ss+"부터":"처음부터";th.appendChild(at);
+  var url="https://www.youtube.com/watch?v="+id+(st?"&t="+st+"s":"");
+  var a=document.createElement("a");a.href=url;a.target="_blank";a.rel="noopener";a.textContent="유튜브에서 열기";$(".tx",v).appendChild(a);
+  th.setAttribute("aria-label",$("b",v).textContent+" 재생");
+  th.onclick=function(){if(v.dataset.e==="0"){window.open(url,"_blank","noopener");return}
+    var f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/"+id+"?autoplay=1&rel=0"+(st?"&start="+st:"");
+    f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.referrerPolicy="strict-origin-when-cross-origin";f.title=$("b",v).textContent;th.replaceWith(f)}});
 var KEY="himec-guide-ck",S={};try{S=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){}
 $$(".ck li").forEach(function(li,i){var k=(li.closest(".sec")||{id:"x"}).id+"#"+li.textContent.trim().slice(0,24);
   var cb=document.createElement("input");cb.type="checkbox";cb.checked=!!S[k];var sp=document.createElement("span");sp.innerHTML=li.innerHTML;li.innerHTML="";
