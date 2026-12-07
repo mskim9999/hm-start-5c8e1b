@@ -90,6 +90,35 @@ tbody tr:hover td{background:#f8fafd}
 .note{color:var(--sub);font-size:.82rem;margin-top:10px}
 .todo{margin:10px 0;padding:10px 14px;border:1px dashed #d9a400;border-radius:6px;background:#fffbea;font-size:.9rem;max-width:900px}
 .todo b{color:#8a6500}
+/* 스케치 그림 */
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin:14px 0;max-width:1000px}
+.fg{margin:0;border:1px solid var(--line);border-radius:6px;padding:12px 12px 10px;background:#fffdf7}
+.fg.wide{grid-column:1/-1}
+.fg svg{display:block;width:100%;height:auto;max-height:240px;margin:0 auto}
+.fg figcaption{margin-top:6px;font-size:.84rem;color:#333;text-align:center;line-height:1.5}
+.fg figcaption b{display:block;font-size:.9rem}
+.fg .ln{fill:none;stroke:#2b2f36;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;filter:url(#sk)}
+.fg .thin{fill:none;stroke:#9aa1ab;stroke-width:1.4;stroke-dasharray:3 5;stroke-linecap:round}
+.fg .st{stroke:#2b2f36;stroke-width:2;filter:url(#sk)}
+.fg .top{fill:#cfe2fb}.fg .me{fill:#ffe08a}.fg .etc{fill:#fff}.fg .drv{fill:#e6e8eb}
+.fg text{font:650 12px "Pretendard",sans-serif;fill:#1a1a1a;text-anchor:middle}
+.fg text.s{font-weight:500;font-size:11px;fill:#5b636e}
+.lg{display:flex;gap:16px;flex-wrap:wrap;font-size:.82rem;color:#444;margin:4px 0 0}
+.lg i{display:inline-block;width:14px;height:14px;border-radius:50%;border:1.5px solid #2b2f36;vertical-align:-2px;margin-right:5px}
+/* 결과물 예시 */
+.pair{margin:12px 0 26px;max-width:900px}
+.lab{display:inline-block;margin:10px 0 6px;padding:2px 10px;border-radius:3px;background:var(--ink);color:#fff;font-size:.76rem;font-weight:750}
+.lab.o{background:var(--blue)}
+.out{border:1px solid #cfd6de;border-radius:6px;background:#fff;box-shadow:0 1px 5px rgb(0 0 0/.07);padding:20px 24px;font-size:.9rem;line-height:1.7}
+.out h5{margin:0 0 10px;font-size:1.05rem;text-align:center;letter-spacing:-.01em}
+.out h6{margin:14px 0 4px;font-size:.92rem}
+.out p,.out ul,.out ol{margin:4px 0}.out ul,.out ol{padding-left:20px}
+.out table{font-size:.86rem}.out .tw{margin:8px 0}
+.out .meta{color:var(--sub);font-size:.82rem;text-align:right}
+.out .cn{color:#b25c00;font-weight:650}
+.ctx{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0;border:1px solid var(--line);border-radius:6px;overflow:hidden;margin:12px 0;max-width:1000px}
+.ctx div{padding:12px 14px;border-right:1px solid var(--line);background:#fff;font-size:.88rem}
+.ctx div b{display:block;color:var(--blue);font-size:.8rem;margin-bottom:2px}
 mark{background:#ffe66b;padding:0 1px}
 .empty{padding:60px 10px;text-align:center;color:var(--sub)}
 .foot{margin-top:50px;padding-top:16px;border-top:1px solid var(--line);color:var(--sub);font-size:.8rem;line-height:1.7}
@@ -100,6 +129,7 @@ mark{background:#ffe66b;padding:0 1px}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><filter id="sk" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3.2"/></filter></defs></svg>
 <header class="top">
   <div class="in">
     <div class="r1">
@@ -133,7 +163,7 @@ var INFO={0:"입사 전에 준비할 것 네 가지 · <b>에피소드</b> · <b
 1:"쉬는 동안 쌓은 것이 입사 후 대화의 밑천이 됩니다 · 공부 · 여행 · 화장 · 그 밖의 것",
 2:"신년인사회 인사말 · 임원 식사 자리 · 건배사 · <b>노란 칸</b>은 본인 말로 채우세요",
 3:"예절 · 의사소통 · 메일 · 보고서 · 근태와 보안 · 회사 규정이 따로 있으면 그것이 우선합니다",
-4:"회의록 · 보고서 · 스킬 만들기 · <b>회사 자료를 외부 AI에 넣기 전에 사내 규정부터 확인</b>"};
+4:"지시문 짜임 · 회의록 · 보고서 · 실제 예시 · 스킬 만들기 · <b>회사 자료를 외부 AI에 넣기 전에 사내 규정부터 확인</b>"};
 var cur=0,sub="";
 function show(){
   var q=$("#fq").value.trim().toLowerCase(),n=0;
