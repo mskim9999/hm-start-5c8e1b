@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>하이멕 신입사원 가이드</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<style>
+/* 화면 구성: 검은 머리 막대(장 메뉴) → 절 띠 → 안내 띠 → 제목 → 빠른 이동 칩 → 본문(절 카드) */
+:root{color-scheme:light;--ink:#1a1a1a;--sub:#5b636e;--line:#e1e4e8;--chip:#d4d9df;--blue:#1256a0;--blue2:#0f4c8f;--bar:#212121;--red:#d91400;--soft:#f6f7f9;--ok:#0a7a3e;--no:#c23a2b}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:15px/1.65 "Pretendard","Noto Sans KR",Arial,sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:anywhere}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:2px solid #3b82f6;outline-offset:2px}
+a{color:var(--blue)}
+.top{background:var(--bar);color:#fff;position:sticky;top:0;z-index:20}
+.top .in{max-width:1280px;margin:0 auto;padding:0 24px}
+.r1{height:62px;display:flex;align-items:center;gap:28px}
+.brand{display:flex;align-items:baseline;gap:6px;white-space:nowrap;font-weight:800;font-size:1.35rem;letter-spacing:-.03em}
+.brand i{font-style:normal;color:#9fc6ff}.brand small{font-size:.72rem;font-weight:600;color:#b8bec6;letter-spacing:0}
+.hs{flex:1;max-width:560px;height:38px;display:flex;align-items:center;gap:8px;padding:0 12px;border-radius:4px;background:#fff;color:#333}
+.hs svg{flex:none}.hs input{flex:1;height:100%;border:0;outline:0;background:transparent;font-size:.92rem}
+.hs kbd{font:600 .7rem/1 inherit;color:#666;border:1px solid #ccc;border-radius:3px;padding:3px 5px}
+.snap{margin-left:auto;white-space:nowrap;font-size:.78rem;color:#c9ced5}.snap b{color:#fff;font-weight:650}
+.r2{height:44px;display:flex;align-items:center;gap:4px;overflow-x:auto;scrollbar-width:none}
+.r2 button{flex:none;height:44px;padding:0 13px;border:0;background:transparent;color:#fff;font-size:.9rem;font-weight:700;white-space:nowrap;position:relative}
+.r2 button:hover{color:#9fc6ff}
+.r2 button[aria-selected=true]::after{content:"";position:absolute;left:10px;right:10px;bottom:0;height:3px;background:#5aa2ff;border-radius:2px 2px 0 0}
+.strip{border-bottom:1px solid var(--line);background:#fafbfc}
+.strip .in{max-width:1280px;margin:0 auto;padding:0 24px;display:flex;overflow-x:auto;scrollbar-width:thin}
+.strip button{height:34px;padding:0 12px;border:0;border-right:1px solid var(--line);background:transparent;color:#555;font-size:.82rem;white-space:nowrap}
+.strip button:first-child{border-left:1px solid var(--line)}
+.strip button[aria-pressed=true]{background:#fff;color:var(--ink);font-weight:750;box-shadow:inset 0 -2px 0 var(--ink)}
+.info{background:var(--blue2);color:#fff;font-size:.84rem;text-align:center;padding:10px 20px}
+.info b{font-weight:750}
+.page{max-width:1280px;margin:0 auto;padding:34px 24px 80px}
+.ttl{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.ttl h1{margin:0;font-size:1.65rem;font-weight:750;letter-spacing:-.03em}
+.ttl .found{margin-left:auto;color:var(--blue);font-size:.88rem;font-weight:700}
+.lead{margin:10px 0 0;color:#333;max-width:860px}
+.btn{height:40px;padding:0 18px;border:1px solid var(--blue);border-radius:4px;background:#fff;color:var(--blue);font-size:.9rem;font-weight:700}
+.btn:hover{filter:brightness(.95)}
+.chips{display:flex;gap:10px;margin:22px 0 4px;padding-bottom:12px;overflow-x:auto;scrollbar-width:thin}
+.chip{flex:none;height:40px;display:flex;align-items:center;gap:9px;padding:0 16px;border:1px solid var(--chip);border-radius:999px;background:#fff;font-size:.92rem;font-weight:600;white-space:nowrap}
+.chip .k{color:var(--red);font-weight:750;font-variant-numeric:tabular-nums}
+.chip:hover{border-color:#8fa6c2}
+/* 절 */
+.sec{margin-top:34px;padding-top:6px;scroll-margin-top:120px}
+.sec>h2{margin:0 0 4px;font-size:1.25rem;font-weight:750;letter-spacing:-.02em;display:flex;align-items:baseline;gap:10px;padding-bottom:10px;border-bottom:2px solid var(--ink)}
+.sec>h2 .no{color:var(--blue);font-variant-numeric:tabular-nums;font-size:.95rem}
+.sec h3{margin:26px 0 8px;font-size:1.02rem;font-weight:750}
+.sec h4{margin:16px 0 6px;font-size:.92rem;font-weight:750;color:#333}
+.sec p{margin:8px 0;max-width:900px}
+.sec ul,.sec ol{margin:6px 0;padding-left:20px;max-width:900px}
+.sec li{margin:3px 0}
+.why{margin:12px 0 0;padding:12px 16px;background:var(--soft);border-left:3px solid var(--blue);max-width:900px;font-size:.94rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:14px;margin:12px 0}
+.card{border:1px solid var(--line);border-radius:6px;padding:16px 18px;background:#fff}
+.card h4{margin:0 0 6px;font-size:.98rem}
+.card p,.card ul{font-size:.92rem;margin:4px 0}
+.card .tag{display:inline-block;margin-bottom:8px;padding:2px 9px;border-radius:999px;background:#eef5ff;color:var(--blue);font-size:.74rem;font-weight:750}
+a.card{display:block;text-decoration:none;color:inherit}a.card:hover{border-color:#8fa6c2;background:#fbfcfe}
+.tw{overflow-x:auto;margin:12px 0;border-top:1px solid #d9dde2}
+table{width:100%;border-collapse:collapse;font-size:.9rem}
+th{padding:10px 12px;background:#f4f5f7;border-bottom:1px solid #d9dde2;font-size:.82rem;font-weight:750;text-align:left;white-space:nowrap;vertical-align:middle}
+td{padding:10px 12px;border-bottom:1px solid #eceef1;vertical-align:top}
+td:first-child{font-weight:650}
+tbody tr:hover td{background:#f8fafd}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:12px 0}
+.do,.dont{border:1px solid var(--line);border-radius:6px;padding:14px 18px}
+.do h4,.dont h4{margin:0 0 6px}
+.do h4{color:var(--ok)}.dont h4{color:var(--no)}
+.do ul,.dont ul{font-size:.92rem;margin:0}
+.say{margin:10px 0;padding:12px 16px;border:1px solid #cfe0f5;border-radius:6px;background:#f5f9ff;max-width:900px;font-size:.94rem}
+.say b.l{display:block;margin-bottom:4px;color:var(--blue);font-size:.78rem;font-weight:750}
+.say p{margin:4px 0}
+.fill{background:#fff3c4;border-radius:3px;padding:0 4px;font-weight:650}
+.pr{position:relative;margin:10px 0;max-width:900px}
+.pr pre{margin:0;padding:14px 16px;padding-right:70px;border-radius:6px;background:#1f2329;color:#e8eaed;font:13px/1.7 "D2Coding",Consolas,"Pretendard",monospace;white-space:pre-wrap;word-break:break-word}
+.pr .cp{position:absolute;top:8px;right:8px;height:28px;padding:0 10px;border:1px solid #555;border-radius:4px;background:#2d323a;color:#dfe3e8;font-size:.74rem}
+.pr .cap{display:block;margin-bottom:4px;color:var(--sub);font-size:.8rem;font-weight:650}
+.ck{list-style:none;padding:0!important;margin:10px 0}
+.ck li{display:flex;gap:10px;align-items:flex-start;padding:8px 2px;border-bottom:1px solid #eceef1}
+.ck input{margin-top:5px;width:16px;height:16px;flex:none;accent-color:var(--blue)}
+.ck li.on span{color:#8b939c;text-decoration:line-through}
+.steps{counter-reset:s;list-style:none;padding:0!important}
+.steps>li{counter-increment:s;position:relative;padding:4px 0 10px 40px}
+.steps>li::before{content:counter(s);position:absolute;left:0;top:4px;width:26px;height:26px;display:grid;place-items:center;border-radius:50%;background:var(--blue);color:#fff;font-size:.8rem;font-weight:750}
+.note{color:var(--sub);font-size:.82rem;margin-top:10px}
+.todo{margin:10px 0;padding:10px 14px;border:1px dashed #d9a400;border-radius:6px;background:#fffbea;font-size:.9rem;max-width:900px}
+.todo b{color:#8a6500}
+mark{background:#ffe66b;padding:0 1px}
+.empty{padding:60px 10px;text-align:center;color:var(--sub)}
+.foot{margin-top:50px;padding-top:16px;border-top:1px solid var(--line);color:var(--sub);font-size:.8rem;line-height:1.7}
+[hidden]{display:none!important}
+@media(max-width:1000px){.snap{display:none}}
+@media(max-width:640px){.r1{height:auto;flex-wrap:wrap;gap:10px;padding:12px 0}.hs{order:3;flex-basis:100%;max-width:none}.top .in,.strip .in,.page{padding-left:14px;padding-right:14px}.ttl h1{font-size:1.35rem}.ttl .found{margin-left:0}.hs kbd{display:none}.info{font-size:.78rem}.two{grid-template-columns:1fr}.top{position:static}.sec{scroll-margin-top:10px}}
+@media print{.top,.strip,.chips,.pr .cp{display:none}.ch{display:block!important}.sec{display:block!important}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="in">
+    <div class="r1">
+      <div class="brand">HIMEC<i>.start</i> <small>신입사원 가이드</small></div>
+      <label class="hs"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#555" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="fq" type="search" placeholder="가이드 안에서 찾기 (예: 엘리베이터, 건배사, 회의록)" aria-label="가이드 검색"><kbd>/</kbd></label>
+      <div class="snap">초안 <b>2026-12-07</b></div>
+    </div>
+    <nav class="r2" aria-label="장" id="nav">
+      <button data-c="0" aria-selected="true">전체 보기</button>
+      <button data-c="1" aria-selected="false">1 에피소드 쌓기</button>
+      <button data-c="2" aria-selected="false">2 발표·자리 준비</button>
+      <button data-c="3" aria-selected="false">3 회사 기본</button>
+      <button data-c="4" aria-selected="false">4 AI 활용</button>
+    </nav>
+  </div>
+</header>
+<div class="strip"><div class="in" id="strip"></div></div>
+<div class="info" id="info"></div>
+
+<main class="page">
+<!--CHAPTERS-->
+<div class="empty" id="none" hidden>찾는 말이 들어간 절이 없습니다.</div>
+<p class="foot">이 가이드는 공개 자료와 면접 준비 때 모은 자료로 쓴 초안입니다. 회사 내부 규정·양식·관행은 입사 후 확인한 것이 우선합니다. 노란 칸은 본인이 채울 자리이고, 점선 상자는 입사 후 확인할 것입니다.<br>체크 표시는 이 브라우저에만 저장됩니다.</p>
+</main>
+
+<script>
+(function(){
+var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
+var INFO={0:"입사 전에 준비할 것 네 가지 · <b>에피소드</b> · <b>발표와 자리</b> · <b>회사 기본</b> · <b>AI 활용</b>",
+1:"쉬는 동안 쌓은 것이 입사 후 대화의 밑천이 됩니다 · 공부 · 여행 · 화장 · 그 밖의 것",
+2:"신년인사회 인사말 · 임원 식사 자리 · 건배사 · <b>노란 칸</b>은 본인 말로 채우세요",
+3:"예절 · 의사소통 · 메일 · 보고서 · 근태와 보안 · 회사 규정이 따로 있으면 그것이 우선합니다",
+4:"회의록 · 보고서 · 스킬 만들기 · <b>회사 자료를 외부 AI에 넣기 전에 사내 규정부터 확인</b>"};
+var cur=0,sub="";
+function show(){
+  var q=$("#fq").value.trim().toLowerCase(),n=0;
+  $$(".ch").forEach(function(ch){
+    var c=+ch.dataset.ch,on=q?c>0:(c===cur);
+    ch.hidden=!on; if(!on)return;
+    $$(".sec",ch).forEach(function(s){
+      var ok=q?s.textContent.toLowerCase().indexOf(q)>=0:(!sub||s.id===sub);
+      s.hidden=!ok; if(ok)n++;
+    });
+    var hd=$(".chhead",ch); if(hd)hd.hidden=!!q||!!sub;
+    if(q)ch.hidden=!$$(".sec",ch).some(function(s){return !s.hidden});
+  });
+  $("#none").hidden=n>0||(!q&&cur===0);
+  $$("#nav button").forEach(function(b){b.setAttribute("aria-selected",!q&&+b.dataset.c===cur)});
+  var st=$("#strip");st.innerHTML="";
+  if(q){st.innerHTML='<button aria-pressed="true">검색 결과 '+n+'개 절</button>';}
+  else{
+    var ch=$('.ch[data-ch="'+cur+'"]'),secs=$$(".sec",ch);
+    var mk=function(id,t){var b=document.createElement("button");b.textContent=t;b.setAttribute("aria-pressed",sub===id);b.onclick=function(){sub=id;show();window.scrollTo(0,0)};st.appendChild(b)};
+    if(secs.length){mk("","전체");secs.forEach(function(s){mk(s.id,s.dataset.t)})}
+    else{$$("#nav button").slice(1).forEach(function(b){var x=document.createElement("button");x.textContent=b.textContent;x.onclick=function(){go(+b.dataset.c)};st.appendChild(x)})}
+  }
+  $("#info").innerHTML=q?"검색 중에는 모든 장에서 찾습니다 · 검색어를 지우면 원래 화면으로 돌아갑니다":INFO[cur];
+}
+function go(c,id){cur=c;sub=id||"";$("#fq").value="";show();window.scrollTo(0,0);
+  try{history.replaceState(null,"","#"+(id||("c"+c)))}catch(e){}}
+window.go=go;
+$$("#nav button").forEach(function(b){b.onclick=function(){go(+b.dataset.c)}});
+document.addEventListener("click",function(e){var a=e.target.closest("[data-go]");if(a){e.preventDefault();var p=a.dataset.go.split(":");go(+p[0],p[1])}
+  var c=e.target.closest(".cp");if(c){var t=$("pre",c.parentNode).textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){c.textContent="복사됨";setTimeout(function(){c.textContent="복사"},1200)},function(){var r=document.createRange();r.selectNodeContents($("pre",c.parentNode));var s=getSelection();s.removeAllRanges();s.addRange(r)})}});
+$("#fq").addEventListener("input",show);
+document.addEventListener("keydown",function(e){if(e.key==="/"&&document.activeElement!==$("#fq")){e.preventDefault();$("#fq").focus()}});
+// 번호·복사 단추·체크
+$$(".ch").forEach(function(ch){$$(".sec",ch).forEach(function(s,i){var h=$("h2",s);if(h&&+ch.dataset.ch>0){var n=document.createElement("span");n.className="no";n.textContent=ch.dataset.ch+"-"+(i+1);h.insertBefore(n,h.firstChild)}})});
+$$(".pr").forEach(function(p){var b=document.createElement("button");b.className="cp";b.type="button";b.textContent="복사";p.appendChild(b)});
+var KEY="himec-guide-ck",S={};try{S=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){}
+$$(".ck li").forEach(function(li,i){var k=(li.closest(".sec")||{id:"x"}).id+"#"+li.textContent.trim().slice(0,24);
+  var cb=document.createElement("input");cb.type="checkbox";cb.checked=!!S[k];var sp=document.createElement("span");sp.innerHTML=li.innerHTML;li.innerHTML="";
+  var lb=document.createElement("label");lb.style.display="contents";lb.appendChild(cb);lb.appendChild(sp);li.appendChild(lb);li.classList.toggle("on",cb.checked);
+  cb.onchange=function(){S[k]=cb.checked;li.classList.toggle("on",cb.checked);try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}});
+var h=location.hash.slice(1),m=/^c(\d)(-\d+)?$/.exec(h);
+if(m){cur=+m[1];if(m[2]&&document.getElementById(h))sub=h}show();
+})();
+</script>
+</body>
+</html>
